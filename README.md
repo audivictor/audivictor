@@ -1,16 +1,21 @@
-## Hi there 👋
+Olá, eu sou Victor Audi
 
-<!--
-**audivictor/audivictor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estou cursando Ciência da Computação e me dedicando ao estudo de programação, com foco em Python e lógica de programação.
+Sempre gostei de pensar em como a tecnologia poderia simplificar as coisas nos processos no dia a dia — foi isso que me trouxe até aqui.
+Ainda estou no início dessa nova fase, testando e aprendendo cada vez mais no processo.
+Também busco minha primeira oportunidade na área para colocar em prática o que venho aprendendo e seguir evoluindo profissionalmente. 
 
-Here are some ideas to get you started:
+## Tecnologias
+- Python (em aprendizado)
+- Git e GitHub
+- Lógica de programação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+- [aprendizado-python](https://github.com/audivictor/aprendizado-python) — repositório com exercícios e projetos que documentam minha evolução gradativa em Python
+
+## Interesses
+Tenho interesse, num futuro próximo, em aprofundar meus conhecimentos em banco de dados, computação em nuvem e cibersegurança, além de seguir evoluindo em automação de processos. 
+Além de pretender explorar outras linguagens de programação além do Python.
+
+## Contato
+- [LinkedIn](https://www.linkedin.com/in/victorhugoaudi)
